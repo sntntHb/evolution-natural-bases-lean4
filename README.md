@@ -51,6 +51,14 @@ bases of evolution algebras through ideals and orthogonal families and introduce
 (2LI). The results here build on their work and give explicit coordinate-level descriptions,
 the exact finiteness dichotomy, rigid examples, and finite-field counts.
 
+The third sub-question of Question 14 (infinitely many natural bases with finite automorphism
+group) was independently answered for characteristic-zero fields by a 2-dimensional example in
+the open unsolved-science pull request
+[#2287](https://github.com/Okidoki9903/unsolved-science/pull/2287) (Brean0, Nov 30 2026),
+which explicitly leaves the first two sub-questions unaddressed. Theorem 3 here extends that
+sub-question to every field and gives examples with trivial automorphism group; Theorems 1, 2
+and 4 address the first two sub-questions.
+
 ## Citation
 
 DOI: to be added after the Zenodo release.
