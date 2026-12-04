@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Natural bases of non-perfect evolution algebras: Lean 4 formalization (FORM-20857)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/sntntHb/evolution-natural-bases-lean4"
+keywords:
+  - evolution algebras
+  - natural bases
+  - Lean 4
+  - formal verification
+  - orthogonal groups

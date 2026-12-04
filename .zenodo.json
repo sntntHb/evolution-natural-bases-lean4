@@ -1,0 +1,12 @@
+{
+  "title": "Natural bases of non-perfect evolution algebras: Lean 4 formalization (FORM-20857)",
+  "description": "Lean 4 formalization (zero imports, standard axioms only) and an independent Python verifier addressing Question 14 of arXiv:2610.22248: block-orthogonal description of natural bases, an exact 1-vs-infinity finiteness dichotomy over infinite fields, explicit algebras with infinitely many natural bases and finite or trivial automorphism group, and exact finite-field counting identities. The multi-block product formula is proved on paper and checked computationally.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [{"name": "Takeyama, Keito"}],
+  "keywords": ["evolution algebras", "natural bases", "Lean 4", "formal verification"],
+  "related_identifiers": [
+    {"identifier": "arXiv:2610.22248", "relation": "references", "scheme": "arxiv"},
+    {"identifier": "arXiv:2006.14460", "relation": "references", "scheme": "arxiv"}
+  ]
+}
