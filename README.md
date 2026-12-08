@@ -1,5 +1,6 @@
 # Natural bases of non-perfect evolution algebras (FORM-20857)
 
+[![Verify Lean 4](https://github.com/sntntHb/evolution-natural-bases-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/evolution-natural-bases-lean4/actions/workflows/verify.yml)
 A Lean 4 formalization plus an independent Python verifier addressing **Question 14** of
 Kaygorodov, Martín González and Viruel, *Evolution algebras: a survey of results and a list
 of open problems* (arXiv:2610.22248): describe the natural bases of non-perfect evolution
