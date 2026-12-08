@@ -1,11 +1,17 @@
 # Natural bases of non-perfect evolution algebras (FORM-20857)
 
 [![Verify Lean 4](https://github.com/sntntHb/evolution-natural-bases-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/evolution-natural-bases-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24967394.svg)](https://doi.org/10.5281/zenodo.24967394)
 A Lean 4 formalization plus an independent Python verifier addressing **Question 14** of
 Kaygorodov, Martín González and Viruel, *Evolution algebras: a survey of results and a list
 of open problems* (arXiv:2610.22248): describe the natural bases of non-perfect evolution
 algebras, decide when there are finitely many, and find algebras with infinitely many natural
 bases but a finite automorphism group.
+
+## Zenodo Archive
+
+- **Version `v1.0.0` DOI:** [`10.5281/zenodo.24967394`](https://doi.org/10.5281/zenodo.24967394) ([Record 24967394](https://zenodo.org/records/24967394))
+- **Concept DOI (all versions):** [`10.5281/zenodo.24967393`](https://doi.org/10.5281/zenodo.24967393)
 
 ## Results
 
